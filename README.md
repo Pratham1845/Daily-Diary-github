@@ -60,42 +60,51 @@ The training started with Python programming and gradually covered important Pyt
 - Day 19: Model Training and Evaluation.
 - Day 20: Project Testing, Documentation, and Conclusion.
 
-## Repository Structure
 
-```text
-Daily-Diary-github/
-│
-├── README.md
-│
-├── Week-1/
-│   ├── Day-01.md
-│   ├── Day-02.md
-│   ├── Day-03.md
-│   ├── Day-04.md
-│   └── Day-05.md
-│
-├── Week-2/
-│   ├── Day-06.md
-│   ├── Day-07.md
-│   ├── Day-08.md
-│   ├── Day-09.md
-│   └── Day-10.md
-│
-├── Week-3/
-│   ├── Day-11.md
-│   ├── Day-12.md
-│   ├── Day-13.md
-│   ├── Day-14.md
-│   └── Day-15.md
-│
-├── Week-4/
-    ├── Day-16.md
-    ├── Day-17.md
-    ├── Day-18.md
-    ├── Day-19.md
-    └── Day-20.md
+## Daily Training Diary
 
-```
+Click on any day below to view the detailed learning activities, concepts covered, practical work, and learning outcomes.
+
+### Week 1 – Python Programming and Libraries
+
+| Day | Topics | Diary |
+|---|---|---|
+| Day 1 | Introduction to Python and AI/ML | [View Day 1](Week1/Day1.md) |
+| Day 2 | Python Fundamentals | [View Day 2](Week1/Day2.md) |
+| Day 3 | Introduction to NumPy | [View Day 3](Week1/Day3.md) |
+| Day 4 | Introduction to Pandas | [View Day 4](Week1/Day4.md) |
+| Day 5 | Matplotlib and Seaborn | [View Day 5](Week1/Day5.md) |
+
+### Week 2 – Data Analysis and EDA
+
+| Day | Topics | Diary |
+|---|---|---|
+| Day 6 | Advanced NumPy and Pandas | [View Day 6](Week2/Day6.md) |
+| Day 7 | Introduction to EDA | [View Day 7](Week2/Day7.md) |
+| Day 8 | Descriptive Statistics and Correlation | [View Day 8](Week2/Day8.md) |
+| Day 9 | Data Visualization and Pattern Identification | [View Day 9](Week2/Day9.md) |
+| Day 10 | Introduction to Data Preprocessing | [View Day 10](Week2/Day10.md) |
+
+### Week 3 – Data Preprocessing and Machine Learning
+
+| Day | Topics | Diary |
+|---|---|---|
+| Day 11 | Advanced Data Preprocessing | [View Day 11](Week3/Day11.md) |
+| Day 12 | Linear Regression | [View Day 12](Week3/Day12.md) |
+| Day 13 | Logistic Regression | [View Day 13](Week3/Day13.md) |
+| Day 14 | Decision Tree Algorithm | [View Day 14](Week3/Day14.md) |
+| Day 15 | Ridge and Lasso Regression | [View Day 15](Week3/Day15.md) |
+
+### Week 4 – Machine Learning and Final Project
+
+| Day | Topics | Diary |
+|---|---|---|
+| Day 16 | Label Encoding and One-Hot Encoding | [View Day 16](Week4/Day16.md) |
+| Day 17 | Random Forest Algorithm | [View Day 17](Week4/Day17.md) |
+| Day 18 | Project Introduction and Dataset Exploration | [View Day 18](Week4/Day18.md) |
+| Day 19 | Model Training and Evaluation | [View Day 19](Week4/Day19.md) |
+| Day 20 | Project Testing and Conclusion | [View Day 20](Week4/Day20.md) |
+
 
 ## Daily Learning Documentation
 
